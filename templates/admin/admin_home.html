@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Admin Home - Railway Security</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="/static/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="/static/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="/static/assets/css/main.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #e6f0ff; /* light blue bg */
+    }
+
+    .dashboard-card {
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .dashboard-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .dashboard-card i {
+      font-size: 2.5rem;
+      color: #0a53be;
+    }
+
+    .dashboard-card h5 {
+      margin-top: 15px;
+      color: #0a53be;
+      font-weight: 600;
+    }
+
+    .dashboard-card p {
+      color: #333;
+    }
+
+    .section-title {
+      color: #0a53be;
+      font-weight: 700;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="header d-flex align-items-center fixed-top" style="background-color: #0a53be;">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="#" class="logo d-flex align-items-center me-auto me-xl-0">
+        <h1 class="sitename text-white">Railway Security</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="/myapp/admin_home/" class="active text-white">Home</a></li>
+          <li class="dropdown"><a href="#" class="text-white"><span>Manage</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="/myapp/admin_get_police/">Police</a></li>
+              <li><a href="/myapp/admin_get_authority/">Authority</a></li>
+            </ul>
+          </li>
+          <li class="dropdown"><a href="#" class="text-white"><span>Alert</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="/myapp/admin_view_criminal/">Criminal</a></li>
+              <li><a href="/myapp/admin_view_obstacle/">Obstacles</a></li>
+            </ul>
+          </li>
+          <li><a href="/myapp/admin_get_complaint/" class="text-white">Complaints</a></li>
+          <li><a href="/myapp/logout/" class="text-white">Logout</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ======= Main ======= -->
+  <main style="margin-top: 100px;">
+    <div class="container">
+      <h2 class="section-title">Admin Dashboard</h2>
+
+      <div class="row g-4">
+        <!-- Police Card -->
+        <div class="col-md-3 col-sm-6">
+          <a href="/myapp/admin_get_police/" class="text-decoration-none">
+            <div class="card dashboard-card p-4 text-center">
+              <i class="bi bi-shield-lock"></i>
+              <h5>Police</h5>
+              <p>Manage police officers</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Authority Card -->
+        <div class="col-md-3 col-sm-6">
+          <a href="/myapp/admin_get_authority/" class="text-decoration-none">
+            <div class="card dashboard-card p-4 text-center">
+              <i class="bi bi-person-badge"></i>
+              <h5>Authority</h5>
+              <p>Manage authorities</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Alerts Card -->
+        <div class="col-md-3 col-sm-6">
+          <a href="/myapp/admin_view_criminal/" class="text-decoration-none">
+            <div class="card dashboard-card p-4 text-center">
+              <i class="bi bi-exclamation-triangle"></i>
+              <h5>Alerts</h5>
+              <p>View criminal & obstacle alerts</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Complaints Card -->
+        <div class="col-md-3 col-sm-6">
+          <a href="/myapp/admin_get_complaint/" class="text-decoration-none">
+            <div class="card dashboard-card p-4 text-center">
+              <i class="bi bi-chat-dots"></i>
+              <h5>Complaints</h5>
+              <p>View user complaints</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <br><br><br><br><br>
+  {%  include 'footer.html' %}
+  <!-- Vendor JS Files -->
+  <script src="/static/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="/static/assets/vendor/aos/aos.js"></script>
+  <script src="/static/assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="/static/assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+</body>
+
+</html>
